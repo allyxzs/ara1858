@@ -1,0 +1,48 @@
+{
+  "pace_kmh": 4.2,
+  "max_km_day": 28,
+  "items": [
+    {
+      "name": "Old town gate",
+      "km": 24,
+      "lodging": true,
+      "water_points": 3
+    },
+    {
+      "name": "Vineyard villages",
+      "km": 27,
+      "lodging": true,
+      "water_points": 2
+    },
+    {
+      "name": "High moor",
+      "km": 31,
+      "lodging": false,
+      "water_points": 0
+    },
+    {
+      "name": "River crossing",
+      "km": 22,
+      "lodging": true,
+      "water_points": 4
+    },
+    {
+      "name": "Pine forest",
+      "km": 26,
+      "lodging": true,
+      "water_points": 1
+    },
+    {
+      "name": "Stone bridge",
+      "km": 25,
+      "lodging": true,
+      "water_points": 3
+    },
+    {
+      "name": "Cathedral square",
+      "km": 19,
+      "lodging": true,
+      "water_points": 2
+    }
+  ]
+}
